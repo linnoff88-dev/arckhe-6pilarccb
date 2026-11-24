@@ -1,8 +1,8 @@
 # RELATORIO DE SITUACAO - 6 Pilares do Claude Code (Edicao Basica)
 
 **Projeto:** 6pilarcc (6pilarccb)
-**Repositorio:** https://github.com/inematds/6pilarccb
-**GitHub Pages:** https://inematds.github.io/6pilarccb/
+**Repositorio:** https://github.com/linnoff88-dev/6pilarccb
+**GitHub Pages:** https://linnoff88-dev.github.io/
 **Data:** 2026-03-07
 **Status Geral:** Trilha 1 COMPLETA | Trilhas 2-6 em espera
 
@@ -62,7 +62,7 @@
 - Todas as navegacoes entre modulos (anterior/proximo)
 - Todos os breadcrumbs (voltar ao inicio, voltar a trilha)
 - Todos os modais com iframes (5 modais apontando para modulo-1-X.html)
-- Links externos (INEMA.CLUB)
+- Links externos (ARCKHÉ AI)
 - Ancoras internas (#mod-1-1 ate #mod-1-5)
 
 ### Links Placeholder (#)
@@ -83,7 +83,7 @@
 - Topicos expansiveis com toggle JS
 - Modais com iframe para preview de modulos
 - Navegacao sticky com backdrop-blur
-- Cores consistentes: Emerald (T1), Primary Yellow (#FACC15), Sky (INEMA.CLUB)
+- Cores consistentes: Emerald (T1), Primary Yellow (#FACC15), Sky (ARCKHÉ AI)
 
 ---
 
@@ -92,10 +92,10 @@
 ```
 cbf74a2 feat: modulos 1.2 a 1.5 completos da Trilha 1
 0c19dc4 feat: pagina completa do Modulo 1.1 - Comandos Essenciais
-0d67cee feat: pagina principal + trilha 1 (Atalhos do Claude) no formato INEMA.CLUB
+0d67cee feat: pagina principal + trilha 1 (Atalhos do Claude) no formato ARCKHÉ AI
 ```
 
-**Remote:** git@github.com:inematds/6pilarccb.git (SSH)
+**Remote:** git@github.com:linnoff88-dev/6pilarccb.git (SSH)
 
 ---
 

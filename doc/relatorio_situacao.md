@@ -1,8 +1,8 @@
 # RELATORIO DE SITUACAO - 6 Pilares do Claude Code (Edicao Basica)
 
 **Projeto:** 6pilarcc (6pilarccb)
-**Repositorio:** https://github.com/linnoff88-dev/6pilarccb
-**GitHub Pages:** https://linnoff88-dev.github.io/
+**Repositorio:** https://github.com/linnoff88-dev/arckhe-6pilarccb
+**GitHub Pages:** https://linnoff88-dev.github.io/arckhe-6pilarccb/
 **Data:** 2026-03-07
 **Status Geral:** Trilha 1 COMPLETA | Trilhas 2-6 em espera
 
